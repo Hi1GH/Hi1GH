@@ -51,17 +51,19 @@ const FALLBACK = [
   { label: "WEB", lang: "HTML" },
 ];
 
-const SHIP = [
-  "......W......",
-  ".....WWW.....",
-  "....WWRWW....",
-  "...WWWRRWW...",
-  "..WWWRRRRWWW.",
-  ".WWWWRRRRWWWW",
-  "WWWWWBRBWWWWW",
-  "WWWWWBBBWWWWW",
-  "WWWWW...WWWWW",
+// Metade esquerda + centro; a metade direita é espelhada para não errar a asa.
+const SHIP_HALF = [
+  "......W",
+  ".....WW",
+  "....WWR",
+  "...WWWR",
+  "..WWWRR",
+  ".WWWWRR",
+  "WWWWWBR",
+  "WWWWWBB",
+  "WWWWW..",
 ];
+const SHIP = SHIP_HALF.map((row) => row + [...row.slice(0, -1)].reverse().join(""));
 
 const SPRITES = [
   // Boss Galaga

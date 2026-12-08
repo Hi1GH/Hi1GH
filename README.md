@@ -1,35 +1,47 @@
 # Hi1GH
 
-Desenvolvimento de Sistemas · SENAI
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-2F6F6A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-carneiro-02005a39b/)
-
 ![Galaga Animation](https://raw.githubusercontent.com/Hi1GH/Hi1GH/main/galaga-profile.svg)
+
+```text
+1UP  HI1GH          NÍVEL 01          SCORE 002242
+> INSERT COIN para conhecer o jogador
+```
+
+Estudante de Desenvolvimento de Sistemas no SENAI. Comecei em C, passei por JavaScript e hoje estou entre Node.js, Java, SQL e Arduino.
 
 ---
 
-## Sobre mim
+## Sobre o jogador
 
-- Estudo o técnico em Desenvolvimento de Sistemas no SENAI
-- Comecei pela lógica de programação em C e hoje trabalho com JavaScript, Node.js, Java e SQL
-- Gosto de ligar código a hardware com Arduino
-- Aprendo back-end com Node.js e bancos de dados
+Minha primeira vez com código foi na lógica de programação em C: variáveis, laços e aquele orgulho bobo quando o programa finalmente compilava. De lá pra cá, troquei o terminal preto por web, back-end e uma placa Arduino em cima da mesa. Ainda gosto da mesma sensação — entender peça por peça até o sistema funcionar.
 
-## Tecnologias
+## Fase atual
 
-**Linguagens:** C, Java, JavaScript, Python, SQL
+- **Aprendendo:** back-end com Node.js e bancos de dados
+- **Construindo:** SARC, um sistema de acesso e registro de chaves
+- **Explorando:** automação com GitHub Actions e hardware com Arduino
 
-**Stack:** Node.js, Express, MySQL, Arduino
+## Arsenal
 
-**Ferramentas:** Git, GitHub, VS Code
+```text
+Linguagens   C · Java · JavaScript · Python · SQL
+Back-end     Node.js · Express · MySQL
+Hardware     Arduino
+Ferramentas  Git · GitHub · VS Code · GitHub Actions
+```
 
-## Projetos
+## Missões
 
-| Projeto | Descrição | Status |
+| Missão | O que faz | Status |
 | --- | --- | --- |
-| SARC | Sistema de Acesso e Registro de Chaves: controle de chaves e salas via web | Em breve |
+| [SARC](https://github.com/Hi1GH) | Sistema de Acesso e Registro de Chaves: controle de chaves e salas via web | Em breve |
 
-## Contato
+Próxima fase: transformar o que estou estudando em algo que rode de verdade.
+
+## Continue o jogo
+
+Se quiser trocar ideia sobre código, automação ou Arduino:
 
 - GitHub: https://github.com/Hi1GH
-- LinkedIn: https://www.linkedin.com/in/vitor-carneiro-02005a39b/
+- LinkedIn: https://www.linkedin.com/in/vitor-hugo-02005a39b/
+- Abra uma issue — sempre dá para aprender com uma pergunta.
