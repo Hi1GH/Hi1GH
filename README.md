@@ -43,5 +43,5 @@ Próxima fase: transformar o que estou estudando em algo que rode de verdade.
 Se quiser trocar ideia sobre código, automação ou Arduino:
 
 - GitHub: https://github.com/Hi1GH
-- LinkedIn: https://www.linkedin.com/in/vitor-hugo-02005a39b/
+- LinkedIn: https://www.linkedin.com/in/vitor-carneiro-02005a39b/
 - Abra uma issue — sempre dá para aprender com uma pergunta.
