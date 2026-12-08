@@ -2,7 +2,7 @@
 
 Desenvolvimento de Sistemas · SENAI
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-2F6F6A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-hugo-02005a39b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-2F6F6A?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-carneiro-02005a39b/)
 
 ![Galaga Animation](https://raw.githubusercontent.com/Hi1GH/Hi1GH/main/galaga-profile.svg)
 
@@ -32,4 +32,4 @@ Desenvolvimento de Sistemas · SENAI
 ## Contato
 
 - GitHub: https://github.com/Hi1GH
-- LinkedIn: https://www.linkedin.com/in/vitor-hugo-02005a39b/
+- LinkedIn: https://www.linkedin.com/in/vitor-carneiro-02005a39b/
